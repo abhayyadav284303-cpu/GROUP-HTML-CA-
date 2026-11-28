@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The New Place | Housewarming Planner</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-feather"></i>
+            </div>
+
+            <div>
+                <h2>The new place</h2>
+                <p>HOUSEWARMING PLANNER</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <span>Date & time to be decided</span>
+            <button class="guest-header-btn" onclick="showSection('guest-list')">
+                <i class="fa-solid fa-user-group"></i>
+                Guest list
+            </button>
+        </div>
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navigation">
+        <div class="nav-links">
+            <a href="#overview" class="nav-link active">Overview</a>
+            <a href="#registry" class="nav-link">Gift registry</a>
+            <a href="#gift-finder" class="nav-link">Gift finder</a>
+            <a href="#guest-list" class="nav-link">Guest list</a>
+            <a href="#checklist" class="nav-link">Checklist</a>
+        </div>
+
+        <span class="saved-status">
+            <span class="green-dot"></span>
+            Saved in this browser
+        </span>
+    </nav>
+
+
+    <!-- OVERVIEW -->
+    <main id="overview">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <i class="fa-regular fa-sparkles"></i>
+                    A LITTLE GET-TOGETHER AT OUR NEW PLACE
+                </p>
+
+                <h1>
+                    Good things <span>happen</span><br>
+                    when we're home.
+                </h1>
+
+                <p class="hero-description">
+                    We've got the keys. Now let's make this place feel like ours — together.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#registry" class="btn btn-primary">
+                        <i class="fa-solid fa-gift"></i>
+                        Browse the registry
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+
+                    <a href="#guest-list" class="btn btn-secondary">
+                        <i class="fa-solid fa-user-group"></i>
+                        RSVP & bring a dish
+                    </a>
+
+                    <a href="#gift-finder" class="btn btn-secondary">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        Find gifts for our home
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-tag">
+                <i class="fa-solid fa-feather"></i>
+                A day to celebrate
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <p>COMING OVER</p>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h2 id="guest-count">0</h2>
+                <span id="guest-detail">0 yeses · 0 waiting</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <p>GIFTS SPOKEN FOR</p>
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <h2 id="gift-count">0 / 10</h2>
+                <span>No accidental doubles</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <p>PARTY PREP</p>
+                    <i class="fa-regular fa-clipboard"></i>
+                </div>
+                <h2 id="task-count">0 / 6</h2>
+                <span id="task-detail">6 little things left</span>
+            </div>
+
+            <div class="stat-card date-card">
+                <p>SAVE THE AFTERNOON</p>
+                <h2>Date to come</h2>
+                <span>Time & place to come</span>
+                <i class="fa-regular fa-sparkles date-decoration"></i>
+            </div>
+
+        </section>
+
+
+        <!-- MAIN CONTENT -->
+        <section class="content-grid">
+
+            <!-- GIFT REGISTRY -->
+            <div class="registry-section" id="registry">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">PICKED WITH LOVE</p>
+                        <h2>The gift registry</h2>
+                    </div>
+
+                    <a href="#gift-finder" class="text-link">
+                        See everything <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="gift-grid">
+
+                    <article class="gift-card">
+                        <div class="gift-card-top">
+                            <p>KITCHEN</p>
+                            <span>$68</span>
+                        </div>
+                        <h3>Everyday dinnerware set</h3>
+                        <p class="gift-description">Service for four</p>
+                        <div class="gift-divider"></div>
+                        <button class="bring-btn" onclick="claimGift(this)">
+                            <i class="fa-solid fa-gift"></i>
+                            I'll bring this
+                        </button>
+                    </article>
+
+                    <article class="gift-card">
+                        <div class="gift-card-top">
+                            <p>KITCHEN</p>
+                            <span>$42</span>
+                        </div>
+                        <h3>Pour-over coffee maker</h3>
+                        <p class="gift-description">Slow Sunday mornings</p>
+                        <div class="gift-divider"></div>
+                        <button class="bring-btn" onclick="claimGift(this)">
+                            <i class="fa-solid fa-gift"></i>
+                            I'll bring this
+
+                    </article>
+
+                    <article class="gift-card">
+                        <div class="gift-card-top">
+                            <p>KITCHEN</p>
+                            <span>$89</span>
+                        </div>
+                        <h3>Dutch oven</h3>
+                        <p class="gift-description">A kitchen workhorse</p>
+                        <div class="gift-divider"></div>
+                        <button class="bring-btn" onclick="claimGift(this)">
+                            <i class="fa-solid fa-gift"></i>
+                            I'll bring this
+                        </button>
+                    </article>
+
+                    <article class="gift-card">
+                        <div class="gift-card-top">
+                            <p>LIVING ROOM</p>
+                            <span>$54</span>
+                        </div>
+                        <h3>Linen throw blanket</h3>
+                        <p class="gift-description">Soft, warm, and washable</p>
+                        <div class="gift-divider"></div>
+                        <button class="bring-btn" onclick="claimGift(this)">
+                            <i class="fa-solid fa-gift"></i>
+                            I'll bring this
+                        </button>
+                    </article>
+
+                </div>
+            </div>
+
+
+            <!-- CHECKLIST -->
+            <div class="checklist-section" id="checklist">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A LITTLE BIT OF EVERYTHING</p>
+                        <h2>The party checklist</h2>
+                    </div>
+
+                    <a href="#checklist" class="text-link">
+                        Open list <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="checklist-group">
+
+                    <p class="checklist-label">BEFORE GUESTS ARRIVE</p>
+
+                    <label class="check-item">
+                        <input type="checkbox" onchange="updateTasks()">
+                        <span>Send the invitations</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" onchange="updateTasks()">
+                        <span>Plan the food and drinks</span>
+                    </label>
+
+                </div>
+
+                <div class="checklist-group">
+
+                    <p class="checklist-label">SET THE SCENE</p>
+
+                    <label class="check-item">
+                        <input type="checkbox" onchange="updateTasks()">
+                        <span>Set out plates, glasses, and napkins</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" onchange="updateTasks()">
+                        <span>Make room for coats and bags</span>
+                    </label>
+
+                </div>
+
+                <div class="checklist-group">
+
+                    <p class="checklist-label">THE FINAL TOUCHES</p>
+
+                    <label class="check-item">
+                        <input type="checkbox" onchange="updateTasks()">
+                        <span>Clean and decorate the living room</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" onchange="updateTasks()">
+                        <span>Prepare music and lighting</span>
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GIFT FINDER -->
+        <section class="extra-section" id="gift-finder">
+
+            <p class="eyebrow">A THOUGHTFUL LITTLE SOMETHING</p>
+            <h2>Find something they'll love.</h2>
+            <p class="extra-description">
+                A new home deserves thoughtful gifts. Pick something useful,
+                beautiful, or simply made for happy everyday moments.
+            </p>
+
+            <div class="finder-grid">
+
+                <div class="finder-card">
+                    <i class="fa-solid fa-mug-hot"></i>
+                    <h3>For slow mornings</h3>
+                    <p>Coffee makers, mugs and breakfast essentials.</p>
+                </div>
+
+                <div class="finder-card">
+                    <i class="fa-solid fa-couch"></i>
+                    <h3>For cozy evenings</h3>
+                    <p>Soft blankets, cushions and little home comforts.</p>
+                </div>
+
+                <div class="finder-card">
+                    <i class="fa-solid fa-seedling"></i>
+                    <h3>For a little green</h3>
+                    <p>Plants, planters and fresh little corners.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GUEST LIST -->
+        <section class="extra-section guest-section" id="guest-list">
+
+            <p class="eyebrow">GOOD PEOPLE, GOOD COMPANY</p>
+            <h2>The guest list</h2>
+
+            <p class="extra-description">
+                Add your friends and family and keep track of who's coming.
+            </p>
+
+            <div class="guest-form">
+                <input type="text" id="guest-name" placeholder="Enter guest name">
+
+                <select id="guest-status">
+                    <option value="yes">Coming</option>
+                    <option value="waiting">Waiting</option>
+                </select>
+
+                <button class="btn btn-primary" onclick="addGuest()">
+                    <i class="fa-solid fa-plus"></i> Add guest
+                </button>
+            </div>
+
+            <div id="guest-items" class="guest-items">
+                <p class="empty-message">No guests added yet. Invite someone!</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>Made for a home full of friends.</h3>
+
+        <p>
+            <span class="green-dot"></span>
+            Your plans are saved on this device
+        </p>
+    </footer>
+
+</div>
+
+
+<script>
+
+    
+// CONNECT TO JAVA BACKEND
+
+async function saveToJava(data) {
+
+    try {
+
+        const response = await fetch(
+            "http://localhost:8080/api/save",
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify(data)
+            }
+        );
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            throw new Error(
+                "HTTP " + response.status + ": " + result.message
+            );
+        }
+
+        showToast(result.message, "success");
+
+        return true;
+
+    } catch (error) {
+
+        console.error("Backend error:", error);
+
+        showToast(
+            error.message.includes("HTTP")
+                ? error.message
+                : "Unable to connect to Java server. Please try again.",
+            "error"
+        );
+
+        return false;
+    }
+}
+
+
+// WEBSITE NOTIFICATION
+
+function showToast(message, type) {
+
+    const toast = document.getElementById("toast");
+
+    toast.textContent = message;
+
+    toast.className = "toast show " + type;
+
+    setTimeout(() => {
+        toast.classList.remove("show");
+    }, 3500);
+}
+
+
+
+    // CHECKLIST
+    function updateTasks() {
+
+        const checkboxes = document.querySelectorAll(
+            ".checklist-section input[type='checkbox']"
+        );
+
+        const completed = [...checkboxes].filter(
+            checkbox => checkbox.checked
+        ).length;
+
+        document.getElementById("task-count").textContent =
+            completed + " / 6";
+
+        document.getElementById("task-detail").textContent =
+            (6 - completed) + " little things left";
+    }
+
+
+    // GUEST LIST
+    let guests = [];
+
+    function addGuest() {
+
+        const nameInput = document.getElementById("guest-name");
+        const statusInput = document.getElementById("guest-status");
+
+        const name = nameInput.value.trim();
+
+        if (!name) {
+            alert("Please enter a guest name.");
+            return;
+        }
+
+        guests.push({
+            name: name,
+            status: statusInput.value
+        });
+
+        nameInput.value = "";
+
+        renderGuests();
+    }
+
+
+    function renderGuests() {
+
+        const container = document.getElementById("guest-items");
+
+        container.innerHTML = "";
+
+        guests.forEach((guest, index) => {
+
+            const item = document.createElement("div");
+            item.className = "guest-item";
+
+            const guestName = document.createElement("span");
+            guestName.textContent = guest.name;
+
+            const status = document.createElement("span");
+            status.className = "guest-status " + guest.status;
+            status.textContent =
+                guest.status === "yes" ? "Coming" : "Waiting";
+
+            const removeButton = document.createElement("button");
+            removeButton.className = "remove-guest";
+            removeButton.innerHTML = '<i class="fa-solid fa-trash"></i>';
+
+            removeButton.addEventListener("click", () => {
+                guests.splice(index, 1);
+                renderGuests();
+            });
+
+            item.append(guestName, status, removeButton);
+
+            container.appendChild(item);
+        });
+
+        if (guests.length === 0) {
+            container.innerHTML =
+                '<p class="empty-message">No guests added yet. Invite someone!</p>';
+        }
+
+        const coming = guests.filter(
+            guest => guest.status === "yes"
+        ).length;
+
+        const waiting = guests.filter(
+            guest => guest.status === "waiting"
+        ).length;
+
+        document.getElementById("guest-count").textContent =
+            guests.length;
+
+        document.getElementById("guest-detail").textContent =
+            coming + " yeses · " + waiting + " waiting";
+    }
+
+
+    // NAVIGATION
+    function showSection(id) {
+        document.getElementById(id).scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+
+
+    // ACTIVE NAVIGATION
+    document.querySelectorAll(".nav-link").forEach(link => {
+
+        link.addEventListener("click", function() {
+
+            document.querySelectorAll(".nav-link").forEach(item => {
+                item.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
